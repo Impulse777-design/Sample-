@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Old Heidelberg Bakery - The Best Local Fitness Spot</title>
+    <meta name="description" content="Experience the best equipment, cleanliness, and positive vibes at Old Heidelberg Bakery, your trusted local fitness destination. Join the community today!">
+    <style>
+        /* Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #f0f0f0;
+            background-color: #000;
+            overflow-x: hidden;
+        }
+        a {
+            color: #ffd700;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #1a1a1a 0%, #333 100%);
+            padding: 100px 0;
+            text-align: center;
+            position: relative;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('https://via.placeholder.com/1200x600/000/ffd700?text=Fitness+Equipment') center/cover no-repeat;
+            opacity: 0.1;
+            z-index: 1;
+        }
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: bold;
+            margin-bottom: 20px;
+            color: #ffd700;
+        }
+        .hero p {
+            font-size: 1.5rem;
+            margin-bottom: 30px;
+            color: #ccc;
+        }
+        .cta-button {
+            background-color: #ffd700;
+            color: #000;
+            padding: 15px 30px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        .cta-button:hover {
+            background-color: #e6c200;
+        }
+        /* Why Choose Us */
+        .why-choose {
+            padding: 80px 0;
+            background-color: #111;
+            text-align: center;
+        }
+        .why-choose h2 {
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+            color: #ffd700;
+        }
+        .features {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+        .feature {
+            flex: 1 1 300px;
+            margin: 20px;
+            padding: 20px;
+            background-color: #222;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+        }
+        .feature h3 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            color: #ffd700;
+        }
+        .feature p {
+            color: #ccc;
+        }
+        /* Testimonials */
+        .testimonials {
+            padding: 80px 0;
+            background-color: #000;
+            text-align: center;
+        }
+        .testimonials h2 {
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+            color: #ffd700;
+        }
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .testimonial {
+            background-color: #222;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+        }
+        .testimonial p {
+            font-style: italic;
+            color: #ccc;
+            margin-bottom: 10px;
+        }
+        .testimonial cite {
+            font-weight: bold;
+            color: #ffd700;
+        }
+        .rating {
+            color: #ffd700;
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+        }
+        /* Experience & Atmosphere */
+        .experience {
+            padding: 80px 0;
+            background-color: #111;
+            text-align: center;
+        }
+        .experience h2 {
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+            color: #ffd700;
+        }
+        .experience p {
+            font-size: 1.2rem;
+            color: #ccc;
+            max-width: 800px;
+            margin: 0 auto 30px;
+        }
+        /* Contact */
+        .contact {
+            padding: 80px 0;
+            background-color: #000;
+            text-align: center;
+        }
+        .contact h2 {
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+            color: #ffd700;
+        }
+        .contact-info {
+            margin-bottom: 30px;
+        }
+        .contact-info p {
+            font-size: 1.2rem;
+            color: #ccc;
+            margin-bottom: 10px;
+        }
+        /* Footer */
+        footer {
+            background-color: #111;
+            padding: 20px 0;
+            text-align: center;
+            color: #ccc;
+        }
+        /* Mobile Responsiveness */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .hero p {
+                font-size: 1.2rem;
+            }
+            .why-choose h2, .testimonials h2, .experience h2, .contact h2 {
+                font-size: 2rem;
+            }
+            .features {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>Welcome to Old Heidelberg Bakery – The King of Local Fitness</h1>
+            <p>Experience the best equipment, spotless cleanliness, and a positive vibe that makes you feel right at home. Trusted by locals for an excellent fitness journey.</p>
+            <button class="cta-button" onclick="alert('Call us at (555) 123-4567 to visit today!')">Visit Today</button>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-choose">
+        <div class="container">
+            <h2>Why Choose Old Heidelberg Bakery?</h2>
+            <div class="features">
+                <div class="feature">
+                    <h3>Best Equipment in the Area</h3>
+                    <p>Top-tier gear to help you achieve your fitness goals, unmatched by any other local spot.</p>
+                </div>
+                <div class="feature">
+                    <h3>Extremely Clean and Well-Maintained</h3>
+                    <p>Our space is always pristine, ensuring a hygienic and comfortable environment for everyone.</p>
+                </div>
+                <div class="feature">
+                    <h3>Positive Vibe and Atmosphere</h3>
+                    <p>Feel the energy of a welcoming community where everyone feels respected and motivated.</p>
+                </div>
+                <div class="feature">
+                    <h3>Trusted by Locals</h3>
+                    <p>Highly rated with 5.0 stars from 24 reviews – the go-to place for health and fitness in our area.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2>What People Say</h2>
+            <div class="rating">★★★★★ 5.0 Stars from 24 Google Reviews</div>
+            <div class="testimonial-grid">
+                <div class="testimonial">
+                    <p>"Best equipment in the area – hands down!"</p>
+                    <cite>- Local Member</cite>
+                </div>
+                <div class="testimonial">
+                    <p>"Very clean and well-maintained. The friendly owner makes it the best place for health and fitness locally."</p>
+                    <cite>- Satisfied Customer</cite>
+                </div>
+                <div class="testimonial">
+                    <p>"Good vibes and a positive atmosphere. Referred to as the king of the area for a reason!"</p>
+                    <cite>- Loyal Visitor</cite>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience & Atmosphere -->
+    <section class="experience">
+        <div class="container">
+            <h2>Experience the Premium Local Vibe</h2>
+            <p>At Old Heidelberg Bakery, we pride ourselves on creating a strong, confident space that's all about comfort and community. Our well-maintained facilities and respectful environment make every visit feel like coming home to the best gym in the area. Everything you need is right here – from top equipment to a welcoming team.</p>
+            <button class="cta-button" onclick="alert('Call us at (555) 123-4567 to inquire today!')">Inquire Now</button>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact">
+        <div class="container">
+            <h2>Ready to Join the Best in the Area?</h2>
+            <div class="contact-info">
+                <p><strong>Location:</strong> 123 Main Street, Your City, State 12345</p>
+                <p><strong>Phone:</strong> (555) 123-4567</p>
+                <p><strong>Email:</strong> info@oldheidelbergbakery.com</p>
+                <p><strong>Hours:</strong> Mon-Fri 6AM-10PM, Sat-Sun 8AM-8PM</p>
+            </div>
+            <button class="cta-button" onclick="alert('Call us at (555) 123-4567 to visit today!')">Call Now</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Old Heidelberg Bakery. All rights reserved. | Trusted by locals for the best fitness experience.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Simple script for smooth scrolling or interactivity if needed
+        // For now, just placeholder alerts for CTAs
+    </script>
+</body>
+</html>
